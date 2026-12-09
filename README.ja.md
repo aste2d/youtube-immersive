@@ -1,17 +1,12 @@
-<div align="center">
-  <h1>YouTube Immersive Player</h1>
+# YouTube Immersive Player
 
-  <p><strong><a href="README.md">English</a></strong> · <strong><a href="README.zh-CN.md">简体中文</a></strong> · <strong><a href="README.zh-TW.md">繁體中文</a></strong> · <strong><a href="README.ja.md">日本語</a></strong></p>
+[![Download on Chrome Web Store](https://img.shields.io/badge/Download_on-Chrome_Web_Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/youtube-immersive/hngegjpdebhohjehhcbkpoaeehbijjbj) [![Join Discord](https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/6eBVR7hUPg) [![Star on GitHub](https://img.shields.io/badge/Star_on-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aste2d/youtube-immersive) [![Support on Ko-fi](https://img.shields.io/badge/Support_on-Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/aste2d)
 
-  <em>YouTube の画面をすっきりさせ、動画に集中しやすくする Chrome 拡張機能です。</em>
-</div>
+![YouTube Immersive Player – デモ](./example.png)
 
-<div align="center">
-  <img src="./example.png"
-       alt="YouTube Immersive Player – デモ"
-       width="800"
-       style="max-width:100%; height:auto;">
-</div>
+YouTube の画面をすっきりさせ、動画に集中しやすくする Chrome 拡張機能です。
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md)
 
 ## インストール
 
@@ -119,4 +114,4 @@ This project is licensed under the Apache License, Version 2.0.
 
 See the LICENSE file for details. 
 
-このプロジェクトを気に入っていただけたら、[コーヒーを一杯おごって](https://afdian.com/a/aste2d/plan)開発を応援していただけるとうれしいです。
+このプロジェクトを気に入っていただけたら、[コーヒーを一杯おごって](https://ko-fi.com/aste2d)開発を応援していただけるとうれしいです。
